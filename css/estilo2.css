@@ -1,0 +1,129 @@
+header {
+    color: gold;
+    padding: 15px;
+    margin: 20px;
+}
+
+body {
+    margin: 50px;
+    background-image: url("../img/fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #0f3057;
+    font-family: 'Open Sans', sans-serif;
+}
+
+li {
+    font-size: 20px;
+}
+
+.galeria h1 {
+    text-align: center;
+    margin: 20px 0 15px 0;
+    font-weight: 300;
+    color: #003049;
+}
+
+.linea {
+    border-top: 5px solid #00a8cc;
+    margin-bottom: 40px;
+}
+
+/* ===== NUEVO DISEÑO DE GALERÍA (VERTICAL) ===== */
+.contenedor-imagenes {
+    display: flex;
+    flex-direction: column;   /* apila las imágenes una debajo de otra */
+    align-items: center;      /* centra las imágenes horizontalmente */
+    width: 90%;
+    margin: 0 auto;
+    gap: 25px;                /* espacio entre imágenes */
+    padding: 20px 0;
+}
+
+.contenedor-imagenes .imagen {
+    width: 80%;               /* ancho de cada imagen */
+    max-width: 800px;         /* límite de tamaño máximo */
+    height: auto;             /* altura automática */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, .5);
+    position: relative;
+}
+
+.imagen img {
+    width: 100%;
+    height: auto;             /* mantiene proporción original */
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.imagen:hover img {
+    transform: scale(1.03);
+}
+
+/* Efecto de superposición (overlay) */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 118, 192, 0.75);
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+    transition: .5s ease;
+}
+
+.overlay h2 {
+    color: #fff;
+    font-weight: 300;
+    font-size: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+}
+
+.imagen:hover .overlay {
+    height: 100%;
+    cursor: pointer;
+}
+
+/* ===== Lightbox ===== */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+#lightbox-img {
+    max-width: 80%;
+    max-height: 80%;
+    margin: auto;
+    display: block;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media screen and (max-width: 600px) {
+    .contenedor-imagenes .imagen {
+        width: 95%;
+    }
+}

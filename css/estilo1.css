@@ -1,0 +1,114 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo y texto general */
+body {
+    margin: 0;
+    background-color: #0D2B57; /* Fondo principal azul */
+    background-image: url("../img/fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #3082e1; /* Texto general en gris claro */
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Encabezado */
+header {
+    background-color: #34e234; /* Fondo blanco para destacar */
+    color: #0D2B57; /* Texto azul oscuro */
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos principales */
+h1 {
+    font-style: oblique;
+    color: #0B3954;
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: left;
+    font-size: 40px;
+}
+
+/* Subtítulos */
+h2 {
+    text-decoration: underline #00a8cc;
+    color: #1F4B82; /* Azul claro para subtítulos */
+    font-style: italic;
+    margin-top: 25px;
+}
+
+/* Párrafos */
+p {
+    text-align: justify;
+    font-size: 20px;
+    color: #3082e1; /* Gris claro sobre fondo oscuro */
+}
+
+/* Listas */
+li {
+    font-size: 20px;
+    color: #3082e1;
+}
+
+/* Botones principales */
+button, .btn {
+    background-color: #6BC048; /* Verde principal */
+    color: #FFFFFF; /* Texto blanco */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #1F4B82; /* Hover azul claro */
+    transform: scale(1.05);
+}
+
+/* Secciones de contenido */
+section {
+    background-color: #3082e1; /* Fondo blanco */
+    color: #0D2B57; /* Texto azul oscuro */
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 1000px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Imágenes */
+#imagen1 {
+    border-radius: 120px;
+    max-width: 20%;
+    height: auto;
+    margin: 10px;
+    padding: 5px;
+    display: block;
+}
+
+/* Pie de página */
+footer {
+    background-color: #0B3954; /* Azul oscuro */
+    color: gold;
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;       /* centra horizontalmente */
+    padding: 40px 60px;   /* agrega espacio interno */
+    background-color: rgba(255, 255, 255, 0.8); /* opcional, mejora legibilidad */
+    border-radius: 10px;  /* opcional, bordes suaves */
+}
